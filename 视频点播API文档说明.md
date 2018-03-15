@@ -285,7 +285,7 @@ count	|视频个数
     "count": 6
 }
 ```
-## 视频首页一级分类下4个视频
+## 视频首页一级分类下的4个视频列表
 名称|说明
 ---|---
 路径	|/vod/api/home/overview?category=xxx
