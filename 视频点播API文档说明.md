@@ -131,4 +131,218 @@ slug	|英文唯一缩写
 }
 ```
 
+## [2. 视频分类列表（/vod/api/category）](#2)
+名称|说明
+---|----	
+路径	|/vod/api/category	
+描述	|返回所有一级分类以及二级分类	
+
+- [/vod/api/category](#2.1)
+```json
+{
+    "动漫": [
+        {
+            "name": "可爱"
+        },
+        {
+            "name": "热血"
+        }
+    ],
+    "电视剧": [
+        {
+            "name": "爱情片"
+        },
+        {
+            "name": "家庭伦理"
+        }
+    ],
+    "电影": [
+        {
+            "name": "动作片"
+        },
+        {
+            "name": "历史片"
+        }
+    ]
+}
+```
+## [3. 视频年份列表（/vod/api/year）](#3)
+名称|说明
+---|----
+路径	|/vod/api/year	
+描述	|返回所有年份	
+
+- [/vod/api/year](#3.1)
+```json
+[
+    "2000",
+    "2008",
+    "2010",
+    "2018"
+]
+```
+## [4. 视频区域列表（/vod/api/region）](#4)
+名称|说明
+---|----
+路径	|/vod/api/region	
+描述	|返回所有地区	
+
+- [/vod/api/region](#4.1)
+```json
+[
+    {
+        "name": "中国"
+    },
+    {
+        "name": "俄罗斯"
+    },
+    {
+        "name": "日本"
+    },
+    {
+        "name": "美国"
+    },
+    {
+        "name": "韩国"
+    }
+]
+```
+## [5. 视频首页随机视频列表（/vod/api/home）](#5)
+名称|说明
+---|----
+路径	|/vod/api/home	
+描述	|返回6（可在后台自定义）个随机视频	
+返回数据	|说明
+---|---
+videos	|视频列表
+count	|视频个数
+
+- [/vod/api/region](#5.5)
+```json
+{
+    "videos": [
+        {
+            "id": 541,
+            "title": "TheFantasticFlyingBooks",
+            "image": "/media/default/2018-02-02%2013-33-54%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE.png.160x90_q85_crop.jpg",
+            "category": "动作片",
+            "definition": "标清",
+            "duration": null,
+            "slug": "thefantasticflyingbooks-1"
+        },
+        {
+            "id": 71,
+            "title": "S03E00",
+            "image": "/media/default/6bd3bb85f4349b13469c6d6883264088.jpg.160x90_q85_crop.jpg",
+            "category": "爱情片",
+            "definition": "标清",
+            "duration": null,
+            "slug": "s03e00"
+        },
+        {
+            "id": 441,
+            "title": "东方20/39",
+            "image": "Error with image url",
+            "category": "动作片",
+            "definition": "标清",
+            "duration": null,
+            "slug": "dong-fang-20-39-8"
+        },
+        {
+            "id": 501,
+            "title": "S03E00",
+            "image": "/media/default/6bd3bb85f4349b13469c6d6883264088.jpg.160x90_q85_crop.jpg",
+            "category": "爱情片",
+            "definition": "标清",
+            "duration": null,
+            "slug": "s03e00-1"
+        },
+        {
+            "id": 531,
+            "title": "S03E00",
+            "image": "/media/default/6bd3bb85f4349b13469c6d6883264088.jpg.160x90_q85_crop.jpg",
+            "category": "爱情片",
+            "definition": "标清",
+            "duration": null,
+            "slug": "s03e00-4"
+        },
+        {
+            "id": 211,
+            "title": "东方20/39",
+            "image": "Error with image url",
+            "category": "电视剧",
+            "definition": "标清",
+            "duration": null,
+            "slug": "dong-fang-20-39-5"
+        }
+    ],
+    "count": 6
+}
+```
+## [6. 视频首页一级分类下4个视频（/vod/api/home/overview）](#6)
+名称|说明
+---|---
+路径	|/vod/api/home/overview?category=xxx
+描述	|返回某个一级分类下的4个视频
+
+必选参数|说明
+---|---	
+category|一级分类名称
+
+- [/vod/api/home/overview?category=电影](#6.1)
+```json
+[
+    {
+        "id": 571,
+        "title": "TheFantasticFlyingBooks",
+        "image": "/media/default/2018-02-02%2013-33-54%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE.png.160x90_q85_crop.jpg",
+        "category": "动作片",
+        "definition": "标清",
+        "duration": null,
+        "slug": "thefantasticflyingbooks-4"
+    },
+    {
+        "id": 561,
+        "title": "TheFantasticFlyingBooks",
+        "image": "/media/default/2018-02-02%2013-33-54%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE.png.160x90_q85_crop.jpg",
+        "category": "动作片",
+        "definition": "标清",
+        "duration": null,
+        "slug": "thefantasticflyingbooks-3"
+    },
+    {
+        "id": 551,
+        "title": "TheFantasticFlyingBooks",
+        "image": "/media/default/2018-02-02%2013-33-54%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE.png.160x90_q85_crop.jpg",
+        "category": "动作片",
+        "definition": "标清",
+        "duration": null,
+        "slug": "thefantasticflyingbooks-2"
+    },
+    {
+        "id": 541,
+        "title": "TheFantasticFlyingBooks",
+        "image": "/media/default/2018-02-02%2013-33-54%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE.png.160x90_q85_crop.jpg",
+        "category": "动作片",
+        "definition": "标清",
+        "duration": null,
+        "slug": "thefantasticflyingbooks-1"
+    }
+]
+```
+- [/vod/api/home/overview](#6.2)
+```json 
+{
+    "error": "缺少分类名称参数category"
+}
+```
+- [/vod/api/home/overview?category=动画片](#6.3)
+```json
+{
+    "error": "视频列表为空,请检查分类名称"
+}
+```
+
+
+ 
 
