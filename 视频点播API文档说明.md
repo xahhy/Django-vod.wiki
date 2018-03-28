@@ -349,6 +349,41 @@ category|一级分类名称
 }
 ```
 
+## 视频详细信息
+名称|说明
+---|---
+路径	|/vod/api/{id}
+描述	|返回某个id的视频详细信息，包括名称、封面图片、视频播放地址、所属分类、简介、分辨率、剧集
 
- 
+> 如果该视频是一个视频列表，比如电视剧。那么会在`video_list`里列出所有视频的详细信息。
+```json
+{
+    "title": "TheFantasticFlyingBooks",
+    "image": "http://192.168.56.101/media/default/2018-02-02%2013-33-54%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE.png",
+    "video": "http://192.168.56.101/media/default/2018/03/05/TheFantasticFlyingBooks.mp4",
+    "category": "动作片",
+    "description": "<p>\r\n\tThe 360全景狮子 description\r\n</p>\r\n<p>\r\n\t<img src=\"/media/kindeditor/2018/3/379f6ebc-21e8-11e8-8de6-080027654c7c.jpg\" alt=\"\" width=\"89\" height=\"50\" title=\"\" align=\"\" /> \r\n</p>",
+    "definition": "标清",
+    "video_list": [
+        {
+            "title": "S03E00",
+            "description": "The S03E00 description",
+            "video": "http://192.168.56.101/media/default/2018/03/14/S03E00.mp4",
+            "select_name": "1"
+        },
+        {
+            "title": "360全景狮子",
+            "description": "The TheFantasticFlyingBooks description",
+            "video": "http://192.168.56.101/media/default/2018/03/04/360%E5%85%A8%E6%99%AF%E7%8B%AE%E5%AD%90.mp4",
+            "select_name": "1"
+        },
+        {
+            "title": "生活大爆炸S11",
+            "description": "The 生活大爆炸S11 description",
+            "video": null,
+            "select_name": "1"
+        }
+    ]
+}
+```
 
