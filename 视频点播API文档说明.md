@@ -225,7 +225,7 @@ slug	|英文唯一缩写
 videos	|视频列表
 count	|视频个数
 
-- [/vod/api/region](#5.5)
+- [/vod/api/home](#5.5)
 ```json
 {
     "videos": [
