@@ -290,12 +290,16 @@ count	|视频个数
 ## 视频首页一级分类下的4个视频列表
 名称|说明
 ---|---
-路径	|/vod/api/home/overview?category=xxx
-描述	|返回某个一级分类下的4个视频
+路径	|/vod/api/home/overview?category=xxx&length=xxx
+描述	|返回某个一级分类下的length（默认为4）个视频
 
 必选参数|说明
 ---|---	
 category|一级分类名称
+
+可选参数|说明
+---|---
+length|返回视频的数量
 
 - [/vod/api/home/overview?category=电影](#6.1)
 ```json
